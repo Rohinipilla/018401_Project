@@ -1,0 +1,34 @@
+﻿@page "/trainers/bytype/{trainerid}"
+
+<h3>List of Trainers based on Type</h3>
+@if (trainers == null)
+{
+    <p><em>No trainers of this type</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Trainer ID</th>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Email</th>
+                <th>Phone No</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainer in trainers)
+            {
+                <tr>
+                    <td>@trainer.TrainerId</td>
+                    <td>@trainer.TrainerName</td>
+                    <td>@trainer.Type</td>
+                    <td>@trainer.Email</td>
+                    <td>@trainer.Phone</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a href="/trainers">Back to List</a>

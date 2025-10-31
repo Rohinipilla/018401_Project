@@ -1,0 +1,66 @@
+﻿@page "/trainings/trainees/delete/{trainingid}/{empid}"
+
+@inject NavigationManager Navigation
+
+<h3 style="margin-top:20px; margin-bottom:15px;">Delete Trainee</h3>
+
+    <table style="width:100%; max-width:600px; margin-bottom:20px; border-collapse:collapse;">
+        <tbody>
+            <tr>
+                <th style="text-align:left; padding:8px;">Training ID</th>
+                <td style="text-align:left; padding:8px;">@trainee.TrainingId</td>
+            </tr>
+            <tr>
+                <th style="text-align:left; padding:8px;">Employee ID</th>
+                <td style="text-align:left; padding:8px;">@trainee.EmpId</td>
+            </tr>
+            <tr>
+                <th style="text-align:left; padding:8px;">Status</th>
+                <td style="text-align:left; padding:8px;">@trainee.Status</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="margin-bottom:20px;">
+        <button @onclick="DeleteTraineeTraining" class="btn btn-danger">Delete</button>
+    </div>
+
+    <div>
+        <a href="/trainings/trainees/@trainingid" style="text-decoration:none; font-weight:500; color:#007bff;">← Back to List</a>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@* @page "/trainings/trainees/delete/{trainingid}/{empid}"
+
+<h3>Trainee Details</h3>
+<label>Training ID:</label>
+<label>@trainee.TrainingId</label>
+<br />
+<label>Employee ID:</label>
+<label>@trainee.EmpId</label>
+<br />
+<label>Status:</label>
+<label>@trainee.Status</label>
+<br />
+<button @onclick="DeleteTraineeTraining">Delete</button>
+<br />
+<a href="/trainings/trainees/@trainingid">Back to List</a> *@

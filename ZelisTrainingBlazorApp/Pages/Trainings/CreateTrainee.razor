@@ -1,0 +1,99 @@
+﻿@page "/trainings/trainees/createtrainee/{trainingid}"
+
+@using System.ComponentModel.DataAnnotations
+@inject NavigationManager Navigation
+
+<h3 style="margin-bottom:10px;">Add Trainee</h3>
+
+<div class="row">
+    <div class="col-md-4">
+        <EditForm Model="@trainee" OnValidSubmit="SaveTrainee">
+            <DataAnnotationsValidator />
+            <ValidationSummary class="text-danger" />
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Training ID</label>
+                <InputText class="form-control" @bind-Value="trainingid" readonly />
+            </div>
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Employee</label>
+                <InputSelect class="form-control" @bind-Value="trainee.EmpId">
+                    <option value="">-- Select Employee --</option>
+                    @foreach (var tech in EmployeeList)
+                    {
+                        <option value="@tech.EmpId">@tech.EmpName</option>
+                    }
+                </InputSelect>
+                <ValidationMessage For="@(() => trainee.EmpId)" class="text-danger" />
+            </div>
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Status</label>
+                <InputSelect class="form-control" @bind-Value="trainee.Status">
+                    <option value="">-- Select Status --</option>
+                    <option value="C">Complete</option>
+                    <option value="I">Incomplete</option>
+                </InputSelect>
+                <ValidationMessage For="@(() => trainee.Status)" class="text-danger" />
+            </div>
+
+            <div class="form-group" style="margin:10px 0;">
+                <button type="submit" class="btn btn-primary">Save</button>
+            </div>
+        </EditForm>
+    </div>
+</div>
+
+<div>
+    <a href="/trainings/trainees/@trainingid" style="text-decoration:none; margin-top:50px; font-weight:500; color:#007bff;">← Back to List</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+@* @page "/trainings/trainees/createtrainee/{trainingid}"
+
+<h3>Add Trainee</h3>
+
+<EditForm Model="@trainee">
+    <DataAnnotationsValidator></DataAnnotationsValidator>
+    <ValidationSummary />
+
+    <label>Training ID: </label>
+    <InputText class="form-control" @bind-Value="trainingid"  readonly/>
+   
+    <br />
+
+    <div class="mb-3">
+        <label class="form-label">Employee</label>
+        <InputSelect class="form-select" @bind-Value="trainee.EmpId">
+            <option value="">-- Select Employee--</option>
+
+            @foreach (var tech in EmployeeList)
+
+            {
+                <option value="@tech.EmpId">@tech.EmpName</option>
+
+            }
+        </InputSelect>
+        <ValidationMessage For="@(() => trainee.EmpId)" class="text-danger" />
+    </div>
+    <label>Status: </label>
+    
+    <InputSelect @bind-Value="trainee.Status">
+        <option value="">-- Select Status --</option>
+        <option value="C">Complete</option>
+        <option value="I">Incomplete</option>
+    </InputSelect>
+    <ValidationMessage For="@(() => trainee.Status)" />
+    <br />
+    <button @onclick="SaveTrainee">Save</button>
+</EditForm>
+<a href="/trainings/trainees/@trainingid">Back to List</a> *@

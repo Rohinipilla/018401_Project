@@ -1,0 +1,46 @@
+﻿@page "/trainers"
+
+<h3>Index</h3>
+
+
+
+<a href="/trainers/create" class="btn btn-secondary">
+    <i class="fas fa-plus"></i> Create New
+</a>
+<h3>List of Trainers</h3>
+@if (trainers == null)
+{
+    <p><em>Loading....</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Trainer ID</th>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Email</th>
+                <th>Phone No</th>
+                <th>Actions</th>
+                
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainer in trainers)
+            {
+                <tr>
+                    <td>@trainer.TrainerId</td>
+                    <td>@trainer.TrainerName</td>
+                    <td>@trainer.Type</td>
+                    <td>@trainer.Email</td>
+                    <td>@trainer.Phone</td>
+                    <td><a href="/trainers/details/@trainer.TrainerId">Details</a>
+                    <a href="/trainers/edit/@trainer.TrainerId">Edit</a>
+                    <a href="/trainers/delete/@trainer.TrainerId">Delete</a>
+                    <a href="/trainers/bytype/@trainer.Type">ByType</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

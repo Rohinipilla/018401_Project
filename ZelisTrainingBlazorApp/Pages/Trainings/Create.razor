@@ -1,0 +1,128 @@
+﻿@page "/trainings/create"
+
+@using System.ComponentModel.DataAnnotations
+@inject NavigationManager Navigation
+
+<h3 style="margin-bottom:10px;">Add Training</h3>
+
+<div class="row">
+    <div class="col-md-4">
+        <EditForm Model="@training" OnValidSubmit="SaveTraining">
+            <DataAnnotationsValidator />
+            <ValidationSummary class="text-danger" />
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Training ID</label>
+                <InputText @bind-Value="training.TrainingId" class="form-control" />
+                <ValidationMessage For="@(() => training.TrainingId)" class="text-danger" />
+            </div>
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Trainer</label>
+                <InputSelect @bind-Value="training.TrainerId" class="form-control">
+                    <option value="">-- Select Trainer --</option>
+                    @foreach (var trainer in TrainerList)
+                    {
+                        <option value="@trainer.TrainerId">@trainer.TrainerName</option>
+                    }
+                </InputSelect>
+                <ValidationMessage For="@(() => training.TrainerId)" class="text-danger" />
+            </div>
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Technology</label>
+                <InputSelect @bind-Value="training.TechnologyId" class="form-control">
+                    <option value="">-- Select Technology --</option>
+                    @foreach (var tech in TechnologyList)
+                    {
+                        <option value="@tech.TechnologyId">@tech.TechnologyName</option>
+                    }
+                </InputSelect>
+                <ValidationMessage For="@(() => training.TechnologyId)" class="text-danger" />
+            </div>
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Start Date & Time</label>
+                <input type="datetime-local" class="form-control" @bind="training.StartDate" />
+                <ValidationMessage For="@(() => training.StartDate)" class="text-danger" />
+            </div>
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">End Date & Time</label>
+                <input type="datetime-local" class="form-control" @bind="training.EndDate" />
+                <ValidationMessage For="@(() => training.EndDate)" class="text-danger" />
+            </div>
+
+            <div class="form-group" style="margin:10px 0;">
+                <button type="submit" class="btn btn-primary">Save</button>
+            </div>
+        </EditForm>
+    </div>
+</div>
+
+<div>
+    <a href="/trainings" style="text-decoration:none; margin-top:50px; font-weight:500; color:#007bff;">← Back to List</a>
+</div>
+
+
+
+
+@* @page "/trainings/create"
+
+<h2 class="mb-4 text-primary">Create</h2>
+
+<EditForm Model="@training" OnValidSubmit="SaveTraining" class="needs-validation">
+    <DataAnnotationsValidator />
+    <ValidationSummary class="text-danger" />
+
+    <div class="mb-3">
+        <label class="form-label">Training ID</label>
+        <InputText class="form-control" @bind-Value="training.TrainingId" />
+        <ValidationMessage For="@(() => training.TrainingId)" class="text-danger" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Trainer</label>
+        <InputSelect class="form-select" @bind-Value="training.TrainerId">
+            <option value="">-- Select Trainer --</option>
+
+            @foreach (var trainer in TrainerList)
+
+            {
+                <option value="@trainer.TrainerId">@trainer.TrainerName</option>
+
+            }
+        </InputSelect>
+        <ValidationMessage For="@(() => training.TrainerId)" class="text-danger" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Technology</label>
+        <InputSelect class="form-select" @bind-Value="training.TechnologyId">
+            <option value="">-- Select Technology --</option>
+
+            @foreach (var tech in TechnologyList)
+
+            {
+                <option value="@tech.TechnologyId">@tech.TechnologyName</option>
+
+            }
+        </InputSelect>
+        <ValidationMessage For="@(() => training.TechnologyId)" class="text-danger" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Start Date & Time</label>
+        <input type="datetime-local" class="form-control" @bind="training.StartDate" />
+        <ValidationMessage For="@(() => training.StartDate)" class="text-danger" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">End Date & Time</label>
+        <input type="datetime-local" class="form-control" @bind="training.EndDate" />
+        <ValidationMessage For="@(() => training.EndDate)" class="text-danger" />
+    </div>
+
+    <button type="submit" class="btn btn-success me-2">💾 Save</button>
+    <a href="/trainings" class="btn btn-outline-primary">⬅ Back to List</a>
+</EditForm> *@

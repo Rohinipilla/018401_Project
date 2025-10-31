@@ -1,0 +1,35 @@
+﻿@page "/trainings/bytrainer/{trainerid}"
+
+<h3>Trainings By Trainer</h3>
+
+@if (trainings == null)
+{
+    <p><em>No trainings by this trainer</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Training ID</th>
+                <th>Trainer ID</th>
+                <th>Technology ID</th>
+                <th>Start Date</th>
+                <th>End Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var training in trainings)
+            {
+                <tr>
+                    <td>@training.TrainingId</td>
+                    <td>@training.TrainerId</td>
+                    <td>@training.TechnologyId</td>
+                    <td>@training.StartDate</td>
+                    <td>@training.EndDate</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a href="/trainings">Back to List</a>

@@ -1,0 +1,98 @@
+﻿@page "/technologies/create"
+
+@using System.ComponentModel.DataAnnotations
+@inject NavigationManager Navigation
+
+<h3 style="margin-bottom:10px;">Add Technology</h3>
+
+<div class="row">
+    <div class="col-md-4">
+        <EditForm Model="@technology" OnValidSubmit="SaveTechnology">
+            <DataAnnotationsValidator />
+            <ValidationSummary class="text-danger" />
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Technology ID</label>
+                <InputText @bind-Value="technology.TechnologyId" class="form-control" />
+                <ValidationMessage For="@(() => technology.TechnologyId)" class="text-danger" />
+            </div>
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Name</label>
+                <InputText @bind-Value="technology.TechnologyName" class="form-control" />
+                <ValidationMessage For="@(() => technology.TechnologyName)" class="text-danger" />
+            </div>
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Level</label>
+                <InputSelect @bind-Value="technology.Level" class="form-control">
+                    <option value="">-- Select Level --</option>
+                    <option value="B">Beginner</option>
+                    <option value="I">Intermediate</option>
+                    <option value="A">Advanced</option>
+                </InputSelect>
+                <ValidationMessage For="@(() => technology.Level)" class="text-danger" />
+            </div>
+
+            <div class="form-group">
+                <label class="control-label" style="font-weight:500;">Duration</label>
+                <InputNumber @bind-Value="technology.Duration" class="form-control" />
+                <ValidationMessage For="@(() => technology.Duration)" class="text-danger" />
+            </div>
+
+            <div class="form-group" style="margin:10px 0;">
+                <button type="submit" class="btn btn-primary">Save</button>
+            </div>
+        </EditForm>
+    </div>
+</div>
+
+<div>
+    <a href="/technologies" style="text-decoration:none; margin-top:50px; font-weight:500; color:#007bff;">← Back to List</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+@* @page "/technologies/create"
+
+<h3>Add Technology</h3>
+
+<EditForm Model="@technology">
+    <DataAnnotationsValidator></DataAnnotationsValidator>
+    <ValidationSummary />
+    <label>Technology ID: </label>
+    <InputText @bind-Value="technology.TechnologyId" />
+    <ValidationMessage For="@(() => technology.TechnologyId)" />
+    <br />
+    <label>Name: </label>
+    <InputText @bind-Value="technology.TechnologyName" />
+    <ValidationMessage For="@(() => technology.TechnologyName)" />
+    <br />
+    <label>Level: </label>
+    @* <InputText @bind-Value="technology.Level" /> 
+@*     <InputSelect @bind-Value="technology.Level">
+        <option value="">-- Select Level --</option>
+        <option value="B">Beginner</option>
+        <option value="I">Intermediate</option>
+        <option value="A">Advanced</option>
+    </InputSelect>
+
+    <ValidationMessage For="@(() => technology.Level)" />
+    <br />
+    <br />
+    <label>Duration: </label>
+    <InputNumber @bind-Value="technology.Duration" />
+    <ValidationMessage For="@(() => technology.Duration)" />
+    <br />
+    <br />
+    <button @onclick="SaveTechnology">Save</button>
+</EditForm>
+<a href="/technologies">Back to List</a> *@ 

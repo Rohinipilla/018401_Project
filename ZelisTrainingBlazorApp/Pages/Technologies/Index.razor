@@ -1,0 +1,43 @@
+﻿@page "/technologies"
+
+<h3>Index</h3>
+
+<a href="/technologies/create" class="btn btn-secondary">
+    <i class="fas fa-plus"></i> Create New
+</a>
+
+<h3>List of Technologies</h3>
+@if (technologies == null)
+{
+    <p><em>Loading....</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Technology ID</th>
+                <th>Name</th>
+                <th>Level</th>
+                <th>Duration</th>
+                <th>Actions</th>
+                
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var tech in technologies)
+            {
+                <tr>
+                    <td>@tech.TechnologyId</td>
+                    <td>@tech.TechnologyName</td>
+                    <td>@tech.Level</td>
+                    <td>@tech.Duration</td>
+                    <td><a href="/technologies/details/@tech.TechnologyId">Details</a>
+                    <a href="/technologies/edit/@tech.TechnologyId">Edit</a>
+                    <a href="/technologies/delete/@tech.TechnologyId">Delete</a>
+                    <a href="/technologies/bylevel/@tech.Level">ByLevel</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

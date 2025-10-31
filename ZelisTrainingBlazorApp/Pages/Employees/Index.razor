@@ -1,0 +1,46 @@
+﻿@page "/employees"
+
+<h3>Index</h3>
+@* <a href="/employees/create" >Create New</a> *@
+<a href="/employees/create" class="btn btn-secondary">
+    <i class="fas fa-plus"></i> Create New
+</a>
+
+
+<h3>List of Employees</h3>
+@if (employees == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Emp ID</th>
+                <th>Name</th>
+                <th>Designation</th>
+                <th>Email</th>
+                <th>Phone Number</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var emp in employees)
+            {
+                <tr>
+                    <td>@emp.EmpId</td>
+                    <td>@emp.EmpName</td>
+                    <td>@emp.Designation</td>
+                    <td>@emp.Email</td>
+                    <td>@emp.Phone</td>
+                    <td><a href="/employees/details/@emp.EmpId">Details</a> 
+                    <a href="/employees/edit/@emp.EmpId">Edit</a> 
+                    <a href="/employees/delete/@emp.EmpId">Delete</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+

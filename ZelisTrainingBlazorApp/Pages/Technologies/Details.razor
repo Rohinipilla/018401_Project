@@ -1,0 +1,56 @@
+﻿@page "/technologies/details/{techid}"
+
+@inject NavigationManager Navigation
+
+<h3 style="margin-top:20px; margin-bottom:15px;">Technology Details</h3>
+
+<table style="width:100%; max-width:600px; margin-bottom:20px; border-collapse:collapse;">
+    <tbody>
+        <tr>
+            <th style="text-align:left; padding:8px;">Technology ID</th>
+            <td style="text-align:left; padding:8px;">@technology.TechnologyId</td>
+        </tr>
+        <tr>
+            <th style="text-align:left; padding:8px;">Name</th>
+            <td style="text-align:left; padding:8px;">@technology.TechnologyName</td>
+        </tr>
+        <tr>
+            <th style="text-align:left; padding:8px;">Level</th>
+            <td style="text-align:left; padding:8px;">@technology.Level</td>
+        </tr>
+        <tr>
+            <th style="text-align:left; padding:8px;">Duration</th>
+            <td style="text-align:left; padding:8px;">@technology.Duration</td>
+        </tr>
+    </tbody>
+</table>
+
+<div>
+    <a href="/technologies" style="text-decoration:none; font-weight:500; color:#007bff;">← Back to List</a>
+</div>
+
+
+
+
+
+
+
+
+@* @page "/technologies/details/{techid}"
+
+<h3>Technology Details</h3>
+
+<label>Technology ID:</label>
+<label>@technology.TechnologyId</label>
+<br />
+<label>Name:</label>
+<label>@technology.TechnologyName</label>
+<br />
+<label>Level:</label>
+<label>@technology.Level</label>
+<br />
+<label>Duration :</label>
+<label>@technology.Duration</label>
+<br />
+
+<a href="/technologies">Back to List</a> *@

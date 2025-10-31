@@ -1,0 +1,32 @@
+﻿@page "/technologies/bylevel/{level}"
+
+<h3>List of Technologies Based on Level</h3>
+@if (technologies == null)
+{
+    <p><em>Loading....</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Technology ID</th>
+                <th>Name</th>
+                <th>Level</th>
+                <th>Duration</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var tech in technologies)
+            {
+                <tr>
+                    <td>@tech.TechnologyId</td>
+                    <td>@tech.TechnologyName</td>
+                    <td>@tech.Level</td>
+                    <td>@tech.Duration</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a href="/technologies">Back to list</a>

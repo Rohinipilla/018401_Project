@@ -1,0 +1,31 @@
+﻿@page "/trainings/trainees/byemployee/{trainingid}/{empid}"
+
+
+<h3>List of Trainees based on Employee id</h3>
+@if (trainees == null)
+{
+    <p><em>Loading....</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Training ID</th>
+                <th>Employee ID</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainee in trainees)
+            {
+                <tr>
+                    <td>@trainee.TrainingId</td>
+                    <td>@trainee.EmpId</td>
+                    <td>@trainee.Status</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a href="/trainings/trainees/@trainingid">Back to List</a>

@@ -1,0 +1,42 @@
+﻿@page "/trainings/trainees/{trainingid}"
+
+<h3>List of Trainees</h3>
+
+<a href="/trainings/trainees/createtrainee/@trainingid" class="btn btn-secondary">
+    <i class="fas fa-plus"></i> Create New
+</a>
+
+@if (trainees == null)
+{
+    <p><em>Loading....</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Training ID</th>
+                <th>Employee ID</th>
+                <th>Status</th>
+                <th>Actions</th>
+               
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainee in trainees)
+            {
+                <tr>
+                    <td>@trainee.TrainingId</td>
+                    <td>@trainee.EmpId</td>
+                    <td>@trainee.Status</td>
+                    <td><a href="/trainings/trainees/details/@trainee.TrainingId/@trainee.EmpId">Details</a>
+                    <a href="/trainings/trainees/edit/@trainee.TrainingId/@trainee.EmpId">Edit</a>
+                   <a href="/trainings/trainees/delete/@trainee.TrainingId/@trainee.EmpId">Delete</a>
+                    <a href="/trainings/trainees/byemployee/@trainee.TrainingId/@trainee.EmpId">ByEmployee</a>
+                    <a href="/trainings/trainees/bystatus/@trainee.TrainingId/@trainee.Status">ByStatus</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <a href="/trainings">Back to List</a>
+}

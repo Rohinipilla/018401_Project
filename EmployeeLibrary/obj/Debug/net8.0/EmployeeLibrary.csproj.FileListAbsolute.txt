@@ -1,0 +1,29 @@
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\bin\Debug\net8.0\EmployeeLibrary.deps.json
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\bin\Debug\net8.0\EmployeeLibrary.runtimeconfig.json
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\bin\Debug\net8.0\EmployeeLibrary.dll
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\bin\Debug\net8.0\EmployeeLibrary.pdb
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.csproj.AssemblyReference.cache
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.AssemblyInfoInputs.cache
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.AssemblyInfo.cs
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.csproj.CoreCompileInputs.cache
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.dll
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\refint\EmployeeLibrary.dll
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.pdb
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.genruntimeconfig.cache
+C:\DotNet _Training\Final_Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\ref\EmployeeLibrary.dll
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\bin\Debug\net8.0\EmployeeLibrary.deps.json
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\bin\Debug\net8.0\EmployeeLibrary.runtimeconfig.json
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\bin\Debug\net8.0\EmployeeLibrary.dll
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\bin\Debug\net8.0\EmployeeLibrary.pdb
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.csproj.AssemblyReference.cache
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.AssemblyInfoInputs.cache
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.AssemblyInfo.cs
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.csproj.CoreCompileInputs.cache
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.sourcelink.json
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.dll
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\refint\EmployeeLibrary.dll
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.pdb
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\EmployeeLibrary.genruntimeconfig.cache
+C:\Blazor\Project\Zelis Training Portal using DotNet Full Stack and Azure\EmployeeLibrary\obj\Debug\net8.0\ref\EmployeeLibrary.dll

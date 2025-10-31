@@ -1,0 +1,303 @@
+[
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "GetAll",
+    "RelativePath": "api/Trainee",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "Insert",
+    "RelativePath": "api/Trainee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainee",
+        "Type": "ZelisTrainingLibrary.Models.Trainee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "Update",
+    "RelativePath": "api/Trainee/{trainingId}/{empId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "empId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "trainee",
+        "Type": "ZelisTrainingLibrary.Models.Trainee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "Delete",
+    "RelativePath": "api/Trainee/{trainingId}/{empId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "empId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "InsertEmp",
+    "RelativePath": "api/Trainee/Employee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employee",
+        "Type": "ZelisTrainingLibrary.Models.Employee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "GetByEmpId",
+    "RelativePath": "api/Trainee/GetByEmpId/{empId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "empId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "GetByStatus",
+    "RelativePath": "api/Trainee/GetByStatus/{status}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "GetByTrainingId",
+    "RelativePath": "api/Trainee/GetByTrainingId/{trainingId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TraineeController",
+    "Method": "Get",
+    "RelativePath": "api/Trainee/GetByTranIdEmpId/{trainingId}/{empId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "empId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "GetAll",
+    "RelativePath": "api/Training",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Insert",
+    "RelativePath": "api/Training",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "training",
+        "Type": "ZelisTrainingLibrary.Models.Training",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Update",
+    "RelativePath": "api/Training/ByTrainingId/{trainingId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "training",
+        "Type": "ZelisTrainingLibrary.Models.Training",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "GetByTechId",
+    "RelativePath": "api/Training/GetByTechId/{techId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "techId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "GetByTrainerId",
+    "RelativePath": "api/Training/GetByTrainerId/{trainerId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainerId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "GetByTrainingId",
+    "RelativePath": "api/Training/GetByTrainingId/{trainingId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "Delete",
+    "RelativePath": "api/Training/GetByTrainingId/{trainingId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainingId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "InsertTechnology",
+    "RelativePath": "api/Training/Technology",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technology",
+        "Type": "ZelisTrainingLibrary.Models.Technology",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingWebApi.Controllers.TrainingController",
+    "Method": "InsertTrainer",
+    "RelativePath": "api/Training/Trainer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trainer",
+        "Type": "ZelisTrainingLibrary.Models.Trainer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
